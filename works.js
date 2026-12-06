@@ -123,7 +123,7 @@ const WORKS = [
     ],
     "youtube": "https://youtu.be/44FJsRDtA6M?si=C5YvxlLgwBfNlOk5",
     "link": "https://youtu.be/44FJsRDtA6M?si=C5YvxlLgwBfNlOk5",
-    "description": "ロゴ"
+    "description": "BGA"
   },
   {
     "title": "Mitchie Mメドレー合作",
