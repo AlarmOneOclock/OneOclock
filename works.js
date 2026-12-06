@@ -4,12 +4,12 @@ const WORKS = [
     "title": "欠く。feat.花隈千冬",
     "year": "2026",
     "category": "Movie",
-    "thumbnail": "assets/12_BobatoOP/Thumbnail.png",
+    "thumbnail": "assets/2026_08_BobatoOP/Thumbnail.png",
     "images": [
-      "assets/12_BobatoOP/cap01.png",
-      "assets/12_BobatoOP/cap02.png",
-      "assets/12_BobatoOP/cap03.png",
-      "assets/12_BobatoOP/cap04.png"
+      "assets/2026_08_BobatoOP/cap01.png",
+      "assets/2026_08_BobatoOP/cap02.png",
+      "assets/2026_08_BobatoOP/cap03.png",
+      "assets/2026_08_BobatoOP/cap04.png"
     ],
     "youtube": "https://youtu.be/1uf4tSZlBTM?si=1SFGd0Mkxy1jkJ2z",
     "link": "https://youtu.be/1uf4tSZlBTM?si=1SFGd0Mkxy1jkJ2z",
@@ -19,12 +19,12 @@ const WORKS = [
     "title": "棒人間バトルタッググランプリ2026 作品前ムービー",
     "year": "2026",
     "category": "Movie",
-    "thumbnail": "assets/11_BobatoMakuai/Thumbnail.png",
+    "thumbnail": "assets/2026_07_BobatoMakuai/Thumbnail.png",
     "images": [
-      "assets/11_BobatoMakuai/cap01.png",
-      "assets/11_BobatoMakuai/cap02.png",
-      "assets/11_BobatoMakuai/cap03.png",
-      "assets/11_BobatoMakuai/cap04.png"
+      "assets/2026_07_BobatoMakuai/cap01.png",
+      "assets/2026_07_BobatoMakuai/cap02.png",
+      "assets/2026_07_BobatoMakuai/cap03.png",
+      "assets/2026_07_BobatoMakuai/cap04.png"
     ],
     "youtube": "https://youtu.be/4XeMGf47Dno?si=LmxA81GxV4vMrw4i",
     "link": "https://youtu.be/4XeMGf47Dno?si=LmxA81GxV4vMrw4i",
@@ -34,7 +34,7 @@ const WORKS = [
     "title": "セクト・マデンス ロゴ・画面デザイン",
     "year": "2026",
     "category": "Design",
-    "thumbnail": "assets/10_SectMadence/Thumbnail.png",
+    "thumbnail": "assets/2026_06_SectMadence/Thumbnail.png",
     "images": [],
     "youtube": "https://youtu.be/rvixhCaOWMk?si=I5tj7c2k_nhT8rCQ",
     "link": "https://youtu.be/rvixhCaOWMk?si=I5tj7c2k_nhT8rCQ",
@@ -44,12 +44,12 @@ const WORKS = [
     "title": "『Gen-χ』feat.重音テト/∀S∀",
     "year": "2026",
     "category": "Movie",
-    "thumbnail": "assets/09_GenX/Thumbnail.png",
+    "thumbnail": "assets/2026_05_GenX/Thumbnail.png",
     "images": [
-      "assets/09_GenX/cap01.png",
-      "assets/09_GenX/cap02.png",
-      "assets/09_GenX/cap03.png",
-      "assets/09_GenX/cap04.png"
+      "assets/2026_05_GenX/cap01.png",
+      "assets/2026_05_GenX/cap02.png",
+      "assets/2026_05_GenX/cap03.png",
+      "assets/2026_05_GenX/cap04.png"
     ],
     "youtube": "https://youtu.be/bPitOVo37GU?si=ZfqVPOzeobs-Bl_v",
     "link": "https://youtu.be/bPitOVo37GU?si=ZfqVPOzeobs-Bl_v",
@@ -59,7 +59,7 @@ const WORKS = [
     "title": "FOUND0 LIVE DRAWING RELAY",
     "year": "2026",
     "category": "Design/Other",
-    "thumbnail": "assets/08_FOUND0/Thumbnail.jpg",
+    "thumbnail": "assets/2026_04_FOUND0/Thumbnail.jpg",
     "images": [],
     "youtube": "",
     "link": "https://x.com/ctc_rec/status/2084210448828715143",
@@ -69,7 +69,7 @@ const WORKS = [
     "title": "ネタライブ「徒歩2分」フライヤー",
     "year": "2026",
     "category": "Design",
-    "thumbnail": "assets/07_Toho2Fun/Thumbnail.jpg",
+    "thumbnail": "assets/2026_03_Toho2Fun/Thumbnail.jpg",
     "images": [],
     "youtube": "",
     "link": "https://x.com/nasu_pman/status/2081423426309521912?a=yqbHVidlnbn0WWwRro0&s=20",
@@ -79,12 +79,12 @@ const WORKS = [
     "title": "ビルド・トゥ・スクラップ",
     "year": "2026",
     "category": "Movie",
-    "thumbnail": "assets/06_BuildToScrap/Thumbnail.png",
+    "thumbnail": "assets/2026_02_BuildToScrap/Thumbnail.png",
     "images": [
-      "assets/06_BuildToScrap/cap01.png",
-      "assets/06_BuildToScrap/cap02.png",
-      "assets/06_BuildToScrap/cap03.png",
-      "assets/06_BuildToScrap/cap04.png"
+      "assets/2026_02_BuildToScrap/cap01.png",
+      "assets/2026_02_BuildToScrap/cap02.png",
+      "assets/2026_02_BuildToScrap/cap03.png",
+      "assets/2026_02_BuildToScrap/cap04.png"
     ],
     "youtube": "https://youtu.be/rXBqYHwNu0Y?si=dJ0vDDrFDoORy6Td",
     "link": "https://youtu.be/rXBqYHwNu0Y?si=dJ0vDDrFDoORy6Td",
@@ -94,7 +94,7 @@ const WORKS = [
     "title": "『Twinkle Memory*』PV ロゴ",
     "year": "2026",
     "category": "Design",
-    "thumbnail": "assets/05_Meltier/Thumbnail.jpg",
+    "thumbnail": "assets/2026_01_Meltier/Thumbnail.jpg",
     "images": [],
     "youtube": "https://youtu.be/OmnW53qW2EE?si=IltFINgR7webGUiI",
     "link": "https://youtu.be/OmnW53qW2EE?si=IltFINgR7webGUiI",
@@ -104,7 +104,7 @@ const WORKS = [
     "title": "もふもふゲーム配信 チャンネルロゴ",
     "year": "2025",
     "category": "Design",
-    "thumbnail": "assets/04_MofuMofu/Thumbnail.jpg",
+    "thumbnail": "assets/2025_03_MofuMofu/Thumbnail.jpg",
     "images": [],
     "youtube": "https://www.youtube.com/@mofmofsgamech/videos",
     "link": "https://www.youtube.com/@mofmofsgamech/videos",
@@ -114,12 +114,12 @@ const WORKS = [
     "title": "HOUJIROU / Glitcher",
     "year": "2025",
     "category": "Movie",
-    "thumbnail": "assets/03_Glitcher/Thumbnail.png",
+    "thumbnail": "assets/2025_02_Glitcher/Thumbnail.png",
     "images": [
-      "assets/03_Glitcher/cap01.png",
-      "assets/03_Glitcher/cap02.png",
-      "assets/03_Glitcher/cap03.png",
-      "assets/03_Glitcher/cap04.png"
+      "assets/2025_02_Glitcher/cap01.png",
+      "assets/2025_02_Glitcher/cap02.png",
+      "assets/2025_02_Glitcher/cap03.png",
+      "assets/2025_02_Glitcher/cap04.png"
     ],
     "youtube": "https://youtu.be/44FJsRDtA6M?si=C5YvxlLgwBfNlOk5",
     "link": "https://youtu.be/44FJsRDtA6M?si=C5YvxlLgwBfNlOk5",
@@ -129,30 +129,45 @@ const WORKS = [
     "title": "Mitchie Mメドレー合作",
     "year": "2025",
     "category": "Movie",
-    "thumbnail": "assets/02_Mitche%20M/Thumbnail.png",
+    "thumbnail": "assets/2025_01_Mitche%20M/Thumbnail.png",
     "images": [
-      "assets/02_Mitche%20M/cap01.png",
-      "assets/02_Mitche%20M/cap02.png",
-      "assets/02_Mitche%20M/cap03.png",
-      "assets/02_Mitche%20M/cap04.png"
+      "assets/2025_01_Mitche%20M/cap01.png",
+      "assets/2025_01_Mitche%20M/cap02.png",
+      "assets/2025_01_Mitche%20M/cap03.png",
+      "assets/2025_01_Mitche%20M/cap04.png"
     ],
-    "youtube": "https://youtu.be/kFn5rs0zdsk?list=PLaoV05CF68zp3D4lf6dnV9WzL3W4NOskV&t=504",
-    "link": "https://youtu.be/kFn5rs0zdsk?list=PLaoV05CF68zp3D4lf6dnV9WzL3W4NOskV&t=504",
+    "youtube": "https://youtu.be/kFn5rs0zdsk?si=fNTiQ4CRHnllWSem",
+    "link": "https://youtu.be/kFn5rs0zdsk?si=fNTiQ4CRHnllWSem",
     "description": "一部担当（8:24-8:36）"
   },
   {
     "title": "Asphalt Crack",
     "year": "2024",
     "category": "Movie",
-    "thumbnail": "assets/01_Asphalt/Thumbnail.png",
+    "thumbnail": "assets/2024_01_Asphalt/Thumbnail.png",
     "images": [
-      "assets/01_Asphalt/cap01.png",
-      "assets/01_Asphalt/cap02.png",
-      "assets/01_Asphalt/cap03.png",
-      "assets/01_Asphalt/cap04.png"
+      "assets/2024_01_Asphalt/cap01.png",
+      "assets/2024_01_Asphalt/cap02.png",
+      "assets/2024_01_Asphalt/cap03.png",
+      "assets/2024_01_Asphalt/cap04.png"
     ],
     "youtube": "https://youtu.be/ws8xdzO17qw?si=X5fhcHBP0H3X2sG_",
     "link": "https://youtu.be/ws8xdzO17qw?si=X5fhcHBP0H3X2sG_",
     "description": "BGA"
+  },
+  {
+    "title": "IDENTITY",
+    "year": "2021",
+    "category": "Movie",
+    "thumbnail": "assets/2021_01_IDENTITY/Thumbnail.png",
+    "images": [
+      "assets/2021_01_IDENTITY/cap01.png",
+      "assets/2021_01_IDENTITY/cap02.png",
+      "assets/2021_01_IDENTITY/cap03.png",
+      "assets/2021_01_IDENTITY/cap04.png"
+    ],
+    "youtube": "https://youtu.be/75xbgnS6KyQ?si=nNxWrg2Hb0YxvgOr",
+    "link": "https://youtu.be/75xbgnS6KyQ?si=nNxWrg2Hb0YxvgOr",
+    "description": "コンポジット担当"
   }
 ];
